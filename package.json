@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-3d",
+  "version": "1.0.0",
+  "description": "Personal portfolio website with a placeholder for 3D animations.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
